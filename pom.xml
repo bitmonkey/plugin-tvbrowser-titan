@@ -28,7 +28,7 @@
             <descriptorRefs>
                 <descriptorRef>jar-with-dependencies</descriptorRef>
             </descriptorRefs>
-            <finalName>TitanScheduleDataService</finalName>
+            <finalName>tvbrowser-plugins-titanscheduledataservice</finalName>
             <appendAssemblyId>false</appendAssemblyId>
             <attach>false</attach>
         </configuration>
@@ -56,6 +56,16 @@
         <artifactId>tvbrowser</artifactId>
         <scope>provided</scope>
         <version>3.0.1</version>
+      </dependency>
+      <dependency>
+        <groupId>com.fasterxml.jackson.core</groupId>
+        <artifactId>jackson-core</artifactId>
+        <version>2.20.0</version>
+      </dependency>
+      <dependency>
+        <groupId>org.jsoup</groupId>
+        <artifactId>jsoup</artifactId>
+        <version>1.21.2</version>
       </dependency>
   </dependencies>
   <repositories>
