@@ -1,13 +1,26 @@
+package titandataservice;
 
-import junit.framework.TestCase;
+import org.junit.Before;
+import org.junit.Test;
+import static org.junit.Assert.*;
+
+import devplugin.ChannelGroup;
+
 import titandataservice.TitanDataService;
 
-public class DataFetchTest extends TestCase {
+public class DataFetchTest {
 
-    public void testChannelFetch() {
-    //TODO: Implement test
-        assert(false == true);
+    private TitanDataService titanPlugin;
+
+    @Before
+    public void setUp() {
+        this.titanPlugin = new TitanDataService();
     }
-
     
+    @Test
+    public void testChannelFetchBadHTTPResponse() {
+        ChannelGroup[] channelGroups = this.titanPlugin.getAvailableGroups();
+        this.titanPlugin.getAvailableChannels(channelGroups[0]);
+        assertTrue("Implement test that mocks httpresponse to test logic", false);;
+    }
 }
